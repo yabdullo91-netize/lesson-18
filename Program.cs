@@ -49,6 +49,13 @@ using lesson_18;
 //task3------------------
 // Dog d = new Dog("Rex", "Husky", 3);
 // Console.WriteLine(d);
-//task4------------------
-var p = new Product("Banana", 1.1, 13);
-p.PrintProduct();
+// //task4------------------
+// var p = new Product("Banana", 1.1, 13);
+// p.PrintProduct();
+//task5--------------------------
+Counter counter = new Counter(5);
+counter.PrintValue(); 
+counter.Decrement();
+counter.PrintValue();  
+counter.Reset();
+counter.PrintValue();  
